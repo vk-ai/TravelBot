@@ -88,7 +88,7 @@ questionary==1.4.0
 rasa==1.0.9
 rasa-sdk==1.0.0
 redis==3.3.11
-requests==2.22.0
+requests==2.33.0
 requests-toolbelt==0.9.1
 rocketchat-API==0.6.36
 ruamel.yaml==0.15.100
